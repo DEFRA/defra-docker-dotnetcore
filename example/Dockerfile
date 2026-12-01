@@ -1,4 +1,4 @@
-ARG PARENT_VERSION=2.1.9-dotnet10.0
+ARG PARENT_VERSION=2.1.10-dotnet10.0
 
 # Development stage, used to build the app and provide testing tools
 FROM defradigital/dotnetcore-development:$PARENT_VERSION AS development
