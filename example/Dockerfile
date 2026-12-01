@@ -1,6 +1,6 @@
 ARG PARENT_VERSION=2.1.9-dotnet10.0
 
-# Development stage, used the build the app and provide testing tools
+# Development stage, used to build the app and provide testing tools
 FROM defradigital/dotnetcore-development:$PARENT_VERSION AS development
 
 ENV TZ="Europe/London"
@@ -45,11 +45,12 @@ CMD ["./dev-entrypoint.sh"]
 # Production stage
 FROM defradigital/dotnetcore:$PARENT_VERSION AS production
 
+ENV TZ="Europe/London"
+
 ARG PARENT_VERSION
-ARG PARENT_REGISTRY
 
 # Label the production image with the parent image it extends
-LABEL uk.gov.defra.parent-image=defradigital/dotnetcore-development:${PARENT_VERSION}
+LABEL uk.gov.defra.parent-image=defradigital/dotnetcore:${PARENT_VERSION}
 
 # Expose the app on a defined port, configurable via a build argument
 ARG PORT=3000
