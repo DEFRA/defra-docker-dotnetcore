@@ -1,0 +1,9 @@
+.git
+.env
+**/bin
+**/obj
+**/TestResults
+Dockerfile
+.dockerignore
+LICENCE
+README.md
