@@ -1,5 +1,5 @@
 # Set default values for build arguments
-ARG DEFRA_VERSION=2.1.10
+ARG DEFRA_VERSION=2.1.11
 ARG BASE_VERSION=10.0-alpine3.24
 
 # Extend Alpine variant of ASP.NET base image for small image size

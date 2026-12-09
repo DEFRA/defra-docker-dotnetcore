@@ -7,8 +7,8 @@
   },
   {
     "netVersion": "10.0",
-    "sdkVersion": "10.0.404",
-    "runtimeVersion": "10.0.15",
+    "sdkVersion": "10.0.405",
+    "runtimeVersion": "10.0.16",
     "alpineVersion": "3.24",
     "latest": true
   }
